@@ -15,7 +15,7 @@ when it turned out to rely on a shortcut.
 
 ![Streamlit app](results/app_screenshot.png)
 
-> ⚠️ Student project. **Not a diagnostic tool.**
+Student project. **Not a diagnostic tool.**
 
 ---
 
